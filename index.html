@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaching Reference — Dr. Chandrika</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #0f1117;
+    color: #e8e6e0;
+    min-height: 100vh;
+    padding: 32px 20px;
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.6rem;
+    color: #f0e6c8;
+    text-align: center;
+    margin-bottom: 6px;
+    letter-spacing: 0.01em;
+  }
+
+  .subtitle {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 36px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #1a1d27;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #2a2d3a;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .card.macro::before { background: #4f8ef7; }
+  .card.mna::before { background: #f7724f; }
+  .card.geo::before { background: #4fc98e; }
+
+  .card-icon {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+
+  .card-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1rem;
+    color: #f0e6c8;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2a2d3a;
+  }
+
+  .section-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+    margin-top: 14px;
+    font-weight: 600;
+  }
+
+  .card.macro .section-label { color: #4f8ef7; }
+  .card.mna .section-label { color: #f7724f; }
+  .card.geo .section-label { color: #4fc98e; }
+
+  .item {
+    font-size: 0.78rem;
+    color: #c8c4bc;
+    padding: 6px 10px;
+    background: #12141c;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    line-height: 1.4;
+    border-left: 2px solid transparent;
+  }
+
+  .card.macro .item { border-left-color: #4f8ef724; }
+  .card.mna .item { border-left-color: #f7724f24; }
+  .card.geo .item { border-left-color: #4fc98e24; }
+
+  .item strong {
+    display: block;
+    font-weight: 600;
+    color: #e8e6e0;
+    font-size: 0.76rem;
+  }
+
+  .item span {
+    font-size: 0.72rem;
+    color: #6b7280;
+  }
+
+  .connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3a3d4a;
+    font-size: 1.2rem;
+    padding-top: 40px;
+  }
+
+  .bottom-row {
+    max-width: 900px;
+    margin: 16px auto 0;
+    background: #1a1d27;
+    border-radius: 12px;
+    padding: 20px 24px;
+    border: 1px solid #2a2d3a;
+    border-top: 3px solid #a78bfa;
+  }
+
+  .bottom-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 0.95rem;
+    color: #f0e6c8;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .pill {
+    font-size: 0.72rem;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #12141c;
+    border: 1px solid #2a2d3a;
+    color: #c8c4bc;
+  }
+
+  .pill.purple { border-color: #a78bfa44; color: #a78bfa; }
+  .pill.blue { border-color: #4f8ef744; color: #4f8ef7; }
+  .pill.orange { border-color: #f7724f44; color: #f7724f; }
+  .pill.green { border-color: #4fc98e44; color: #4fc98e; }
+
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Teaching Reference Card</h1>
+<p class="subtitle">Dr. Chandrika Raghavendra — Interview Prep</p>
+
+<div class="grid">
+
+  <!-- MACRO -->
+  <div class="card macro">
+    <div class="card-icon">📊</div>
+    <div class="card-title">Macroeconomics</div>
+
+    <div class="section-label">Textbook</div>
+    <div class="item">
+      <strong>Modern Principles: Macroeconomics</strong>
+      <span>Cowen & Tabarrok (6th Ed.) — MRU</span>
+    </div>
+
+    <div class="section-label">Key Approaches</div>
+    <div class="item">
+      <strong>RBI Policy Analysis</strong>
+      <span>Core vs Headline inflation — LR + ET article as pre-read</span>
+    </div>
+    <div class="item">
+      <strong>GDP & Investment Decisions</strong>
+      <span>"If a firm invests in an Asian EM, how does GDP matter?"</span>
+    </div>
+    <div class="item">
+      <strong>Inflation & Firm Decisions</strong>
+      <span>Debt servicing, pricing, inventory, expectations surveys</span>
+    </div>
+
+    <div class="section-label">Assessment</div>
+    <div class="item">
+      <strong>Monetary Policy Group Assignment</strong>
+      <span>Each team analyses a country's central bank statement</span>
+    </div>
+  </div>
+
+  <!-- M&A -->
+  <div class="card mna">
+    <div class="card-icon">🤝</div>
+    <div class="card-title">M&A and Investment Banking</div>
+
+    <div class="section-label">Textbook</div>
+    <div class="item">
+      <strong>Investment Banking</strong>
+      <span>Pratap Giri — primary reference</span>
+    </div>
+
+    <div class="section-label">HBR Cases</div>
+    <div class="item">
+      <strong>P&G — Gillette</strong>
+      <span>Synergy, valuation, premium justification</span>
+    </div>
+    <div class="item">
+      <strong>Walmart — Flipkart</strong>
+      <span>Market-seeking, EM entry, regulatory risk</span>
+    </div>
+    <div class="item">
+      <strong>Mittal — Arcelor</strong>
+      <span>Hostile takeover, defensive strategies</span>
+    </div>
+    <div class="item">
+      <strong>Lupin — Japan</strong>
+      <span>Cross-border valuation methodology</span>
+    </div>
+
+    <div class="section-label">Contemporary Case</div>
+    <div class="item">
+      <strong>Mahindra — Isuzu</strong>
+      <span>Capability-seeking, India-Japan institutional distance</span>
+    </div>
+  </div>
+
+  <!-- GEONOMICS -->
+  <div class="card geo">
+    <div class="card-icon">🌐</div>
+    <div class="card-title">Geonomics (Elective)</div>
+
+    <div class="section-label">Course Rationale</div>
+    <div class="item">
+      <strong>Gap filled</strong>
+      <span>No course linking geopolitics → supply chains → firm decisions</span>
+    </div>
+
+    <div class="section-label">Key Topics</div>
+    <div class="item">
+      <strong>Chip War (US–China)</strong>
+      <span>Sourcing, manufacturing, investment reshaping</span>
+    </div>
+    <div class="item">
+      <strong>Maritime Chokepoints</strong>
+      <span>Hormuz, Red Sea → energy prices, shipping, inventory</span>
+    </div>
+    <div class="item">
+      <strong>Industrial Policy Shifts</strong>
+      <span>How govt policy reshapes global value chains</span>
+    </div>
+
+    <div class="section-label">Student Takeaway</div>
+    <div class="item">
+      <strong>Framework for navigating disruption</strong>
+      <span>Not just awareness — a structured way to analyse and act</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- RESEARCH LINK -->
+<div class="bottom-row">
+  <div class="bottom-title">🔬 Research → Classroom Links</div>
+  <div class="pills">
+    <div class="pill purple">State visits → deal duration (Applied Economics)</div>
+    <div class="pill blue">Logistics capabilities → CBA flows (Applied Economics)</div>
+    <div class="pill orange">Market & knowledge distance → India inbound CBA (GFJ)</div>
+    <div class="pill green">Chokepoints & geopolitical risk → macro indicators</div>
+    <div class="pill blue">Energy & supply chain connectedness</div>
+    <div class="pill orange">Pollution haven hypothesis → CBA (JCP)</div>
+  </div>
+</div>
+
+</body>
+</html>
